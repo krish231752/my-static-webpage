@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me | Your Name</title>
+  <meta name="description" content="Personal about-me page hosted on AWS Amplify." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="#home" class="logo">YN<span>.</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="avatar">YN</div>
+    <p class="hello">Hello, I'm</p>
+    <h1>Your Name</h1>
+    <p class="tagline">Aspiring Cloud &amp; Full-Stack Developer</p>
+    <div class="buttons">
+      <a href="#projects" class="btn primary">View My Work</a>
+      <a href="#contact" class="btn ghost">Contact Me</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2>About <span>Me</span></h2>
+    <div class="card about-card">
+      <p>
+        Hi! I'm a student and tech enthusiast learning cloud computing and
+        web development. I enjoy building real projects, from React apps to
+        deploying them on AWS using EC2, S3, VPC and Amplify.
+      </p>
+      <p>
+        I believe the best way to learn is by building, breaking and fixing
+        things. Right now I'm focused on mastering AWS fundamentals and
+        deploying full-stack applications.
+      </p>
+      <div class="facts">
+        <div><strong>Location</strong><span>India</span></div>
+        <div><strong>Focus</strong><span>AWS &amp; Web Dev</span></div>
+        <div><strong>Status</strong><span>Open to learn &amp; collaborate</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <h2>My <span>Skills</span></h2>
+    <div class="chips">
+      <span>AWS EC2</span>
+      <span>AWS S3</span>
+      <span>VPC</span>
+      <span>IAM</span>
+      <span>Amplify</span>
+      <span>React</span>
+      <span>Vite</span>
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Linux</span>
+      <span>Git</span>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h2>My <span>Projects</span></h2>
+    <div class="grid">
+      <article class="card project">
+        <h3>Book Management System</h3>
+        <p>A React/Vite application to add, view, update and delete books, deployed on AWS.</p>
+        <div class="tags"><span>React</span><span>Vite</span><span>AWS</span></div>
+      </article>
+      <article class="card project">
+        <h3>Custom AWS VPC</h3>
+        <p>Designed a VPC with public and private subnets, route tables and an Internet Gateway.</p>
+        <div class="tags"><span>VPC</span><span>Networking</span></div>
+      </article>
+      <article class="card project">
+        <h3>This Portfolio</h3>
+        <p>A static about-me page hosted on AWS Amplify with continuous deployment.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>Amplify</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2>Get In <span>Touch</span></h2>
+    <div class="card contact-card">
+      <p>Want to collaborate or just say hi? Reach out!</p>
+      <a class="btn primary" href="mailto:youremail@example.com">youremail@example.com</a>
+      <div class="socials">
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Your Name. Hosted on AWS Amplify.</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
